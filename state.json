@@ -1,14 +1,5 @@
 {
-  "open": {
-    "m1|2027-01-03|18:10": {
-      "src": "m1",
-      "label": "메이플 커닝시티",
-      "date": "2027-01-03",
-      "time": "18:10",
-      "info": "1석",
-      "click": "https://ticket.yes24.com/Perf/60007"
-    }
-  },
+  "open": {},
   "fails": 0,
   "fail_notified": false,
   "maxdate": {
